@@ -5,3 +5,8 @@ Here is the collections about web development stuffs.
 <br>http://www.jianshu.com/p/3bcac18945a3 - Unit test tools
 <br>https://community.risingstack.com/redis-node-js-introduction-to-caching/ - Redis and Node.js
 
+<br> Install Node-gyp tool: npm install --global --production windows-build-tools
+<br> https://github.com/sandeepmistry/noble - Bluetooth in Node.js
+
+<br> https://cylonjs.com/ - Robots framework in Node.js
+
