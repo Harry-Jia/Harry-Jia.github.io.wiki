@@ -10,3 +10,5 @@ Here is the collections about web development stuffs.
 
 <br> https://cylonjs.com/ - Robots framework in Node.js
 
+<br> https://rominirani.com/tutorial-getting-started-with-kubernetes-on-your-windows-laptop-with-minikube-3269b54a226  - Minikube on Win10
+
