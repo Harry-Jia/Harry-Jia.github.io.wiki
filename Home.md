@@ -6,7 +6,7 @@ Here is the collections about web development stuffs.
 <br>https://community.risingstack.com/redis-node-js-introduction-to-caching/ - Redis and Node.js
 <br> https://www.npmjs.com/package/supertest  - RESTFul API test
 <br> http://jamesknelson.com/testing-in-es6-with-mocha-and-babel-6/  - Mocha and Babel 
-
+<br> https://facebook.github.io/jest/docs/en/getting-started.html jtest learning
 
 <br> Install Node-gyp tool: npm install --global --production windows-build-tools
 <br> https://github.com/sandeepmistry/noble - Bluetooth in Node.js
