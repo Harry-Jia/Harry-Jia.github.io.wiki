@@ -20,3 +20,5 @@ Here is the collections about web development stuffs.
 
 <br> Issue 1:  TypeError: Cannot read property 'status' of undefined  while using Istanbul - Upgrade to istanbul 1.1.0-alpha.1 to solve this issue.
 
+<br> How to define middleware in Loopback - http://loopback.io/doc/en/lb3/Defining-middleware.html
+
