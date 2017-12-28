@@ -17,3 +17,6 @@ Here is the collections about web development stuffs.
 
 <br> https://rominirani.com/tutorial-getting-started-with-kubernetes-on-your-windows-laptop-with-minikube-3269b54a226  - Minikube on Win10
 
+
+<br> Issue 1:  TypeError: Cannot read property 'status' of undefined  while using Istanbul - Upgrade to istanbul 1.1.0-alpha.1 to solve this issue.
+
