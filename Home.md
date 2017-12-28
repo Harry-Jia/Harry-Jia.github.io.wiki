@@ -8,6 +8,7 @@ Here is the collections about web development stuffs.
 <br> http://jamesknelson.com/testing-in-es6-with-mocha-and-babel-6/  - Mocha and Babel 
 <br> https://facebook.github.io/jest/docs/en/getting-started.html jtest learning
 <br> https://jasmine.github.io/setup/nodejs.html Jasmine test tool
+<br> http://karma-runner.github.io/2.0/index.html Karma tool
 
 <br> Install Node-gyp tool: npm install --global --production windows-build-tools
 <br> https://github.com/sandeepmistry/noble - Bluetooth in Node.js
