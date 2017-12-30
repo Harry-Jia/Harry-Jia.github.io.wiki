@@ -24,3 +24,4 @@ Please install webpack dev/hot middleware, and put the webpack.js to /boot folde
 
 <br> How to define middleware in Loopback - http://loopback.io/doc/en/lb3/Defining-middleware.html
 
+* How to create React component - https://www.cnblogs.com/Unknw/p/6431375.html
