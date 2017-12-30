@@ -17,11 +17,15 @@ Here is the collections about web development stuffs.
 
 <br> https://rominirani.com/tutorial-getting-started-with-kubernetes-on-your-windows-laptop-with-minikube-3269b54a226  - Minikube on Win10
 
-
-<br> Issue 1:  TypeError: Cannot read property 'status' of undefined  while using Istanbul - Upgrade to istanbul 1.1.0-alpha.1 to solve this issue.
-<br> Issue 2:  how to integrate Webpack with loopback - https://www.jianshu.com/p/5397552e044b. 
+<h2> Q/A </h2>
+* Issue 1:  TypeError: Cannot read property 'status' of undefined  while using Istanbul - Upgrade to istanbul 1.1.0-alpha.1 to solve this issue.
+* Issue 2:  how to integrate Webpack with loopback - https://www.jianshu.com/p/5397552e044b. 
 Please install webpack dev/hot middleware, and put the webpack.js to /boot folder in Loopback project.
 
-<br> How to define middleware in Loopback - http://loopback.io/doc/en/lb3/Defining-middleware.html
+<h2> React Development </h2>
+* Get latest update from https://reactjs.org/
+* propTypes changed since React 15.5  - https://reactjs.org/docs/typechecking-with-proptypes.html. To use propTypes checking, we need to install this plugin - https://www.npmjs.com/package/prop-types
+* How to create React component - https://reactjs.org/tutorial/tutorial.html#getting-started
 
-* How to create React component - https://www.cnblogs.com/Unknw/p/6431375.html
+<h2> LoopBack related </h2>
+* How to define middleware in Loopback - http://loopback.io/doc/en/lb3/Defining-middleware.html
