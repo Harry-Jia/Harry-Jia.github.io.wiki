@@ -26,6 +26,7 @@ Please install webpack dev/hot middleware, and put the webpack.js to /boot folde
 * Get latest update from https://reactjs.org/ <br>
 * propTypes changed since React 15.5  - https://reactjs.org/docs/typechecking-with-proptypes.html. To use propTypes checking, we need to install this plugin - https://www.npmjs.com/package/prop-types <br>
 * How to create React component - https://reactjs.org/tutorial/tutorial.html#getting-started
+* React and Ajax - https://www.jianshu.com/p/764324742e4b
 
 <h2> LoopBack related </h2>
 * How to define middleware in Loopback - http://loopback.io/doc/en/lb3/Defining-middleware.html
