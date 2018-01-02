@@ -30,6 +30,7 @@ Please install webpack dev/hot middleware, and put the webpack.js to /boot folde
 * One sample to use React and Nodejs - http://sahatyalkabov.com/create-a-character-voting-app-using-react-nodejs-mongodb-and-socketio/
 
 * Sample code to use AJAX in React - https://daveceddia.com/ajax-requests-in-react/
+* How to use Redux in React - https://daveceddia.com/how-does-redux-work/
 
 
 <h2> LoopBack related </h2>
