@@ -27,6 +27,10 @@ Please install webpack dev/hot middleware, and put the webpack.js to /boot folde
 * propTypes changed since React 15.5  - https://reactjs.org/docs/typechecking-with-proptypes.html. To use propTypes checking, we need to install this plugin - https://www.npmjs.com/package/prop-types <br>
 * How to create React component - https://reactjs.org/tutorial/tutorial.html#getting-started
 * React and Ajax - https://www.jianshu.com/p/764324742e4b
+* One sample to use React and Nodejs - http://sahatyalkabov.com/create-a-character-voting-app-using-react-nodejs-mongodb-and-socketio/
+
+* Sample code to use AJAX in React - https://daveceddia.com/ajax-requests-in-react/
+
 
 <h2> LoopBack related </h2>
 * How to define middleware in Loopback - http://loopback.io/doc/en/lb3/Defining-middleware.html
