@@ -35,3 +35,6 @@ Please install webpack dev/hot middleware, and put the webpack.js to /boot folde
 
 <h2> LoopBack related </h2>
 * How to define middleware in Loopback - http://loopback.io/doc/en/lb3/Defining-middleware.html
+
+<h2> Need to read </h2>
+* https://www.sitepoint.com/crud-app-react-redux-feathersjs/
