@@ -28,6 +28,7 @@ Please install webpack dev/hot middleware, and put the webpack.js to /boot folde
 * How to create React component - https://reactjs.org/tutorial/tutorial.html#getting-started
 * React and Ajax - https://www.jianshu.com/p/764324742e4b
 * One sample to use React and Nodejs - http://sahatyalkabov.com/create-a-character-voting-app-using-react-nodejs-mongodb-and-socketio/
+* Multi inputs sample in React - https://codepen.io/gaearon/pen/wgedvV?editors=0010
 
 * Sample code to use AJAX in React - https://daveceddia.com/ajax-requests-in-react/
 * How to use Redux in React - https://daveceddia.com/how-does-redux-work/
