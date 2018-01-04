@@ -40,3 +40,6 @@ Please install webpack dev/hot middleware, and put the webpack.js to /boot folde
 
 <h2> Need to read </h2>
 * https://www.sitepoint.com/crud-app-react-redux-feathersjs/
+<h2> New tools </h2>
+* https://www.meteor.com/tutorials/react/forms-and-events
+
