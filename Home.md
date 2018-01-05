@@ -39,7 +39,7 @@ Please install webpack dev/hot middleware, and put the webpack.js to /boot folde
 * How to debug Node JS in VS Code - https://code.visualstudio.com/docs/nodejs/nodejs-debugging
 
 <h2> Need to read </h2>
-* https://www.sitepoint.com/crud-app-react-redux-feathersjs/
+* https://www.sitepoint.com/crud-app-react-redux-feathersjs/ <br> Here is the source code for learning https://github.com/sitepoint-editors/redux-crud-example
 <h2> New tools </h2>
 * https://www.meteor.com/tutorials/react/forms-and-events
 
