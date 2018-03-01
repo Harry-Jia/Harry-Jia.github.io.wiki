@@ -10,6 +10,8 @@ Here is the collections about web development stuffs.
 <br> https://jasmine.github.io/setup/nodejs.html Jasmine test tool
 <br> http://karma-runner.github.io/2.0/index.html Karma tool
 
+<br> https://www.jianshu.com/p/98b854322260  SuperAgent introducing
+
 <br> Install Node-gyp tool: npm install --global --production windows-build-tools
 <br> https://github.com/sandeepmistry/noble - Bluetooth in Node.js
 
