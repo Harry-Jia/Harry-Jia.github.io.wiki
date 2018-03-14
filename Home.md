@@ -9,6 +9,7 @@ Here is the collections about web development stuffs.
 <br> https://facebook.github.io/jest/docs/en/getting-started.html jtest learning
 <br> https://marmelab.com/blog/2016/04/19/e2e-testing-with-node-and-es6.html Selenium with Node.js + Mocha
 <br> https://www.testingexcellence.com/test-automation-tools-for-testing-reactjs-applications/ E2E Testing framework
+<br> https://moduscreate.com/blog/automated-tests-for-react-js-web-apps-using-webdriverio/ E2E Sample
 <br> https://jasmine.github.io/setup/nodejs.html Jasmine test tool
 <br> http://karma-runner.github.io/2.0/index.html Karma tool
 
