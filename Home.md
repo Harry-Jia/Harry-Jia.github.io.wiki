@@ -7,6 +7,7 @@ Here is the collections about web development stuffs.
 <br> https://www.npmjs.com/package/supertest  - RESTFul API test
 <br> http://jamesknelson.com/testing-in-es6-with-mocha-and-babel-6/  - Mocha and Babel 
 <br> https://facebook.github.io/jest/docs/en/getting-started.html jtest learning
+<br> https://marmelab.com/blog/2016/04/19/e2e-testing-with-node-and-es6.html Selenium with Node.js + Mocha
 <br> https://jasmine.github.io/setup/nodejs.html Jasmine test tool
 <br> http://karma-runner.github.io/2.0/index.html Karma tool
 
