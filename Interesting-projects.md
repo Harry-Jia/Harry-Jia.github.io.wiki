@@ -1,3 +1,6 @@
+Home Automation: 
+https://www.calaos.fr/en/ 
+http://www.iobroker.com/
 
 VR: 
 
