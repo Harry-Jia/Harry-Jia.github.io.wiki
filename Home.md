@@ -13,6 +13,10 @@ Here is the collections about web development stuffs.
 <br> https://jasmine.github.io/setup/nodejs.html Jasmine test tool
 <br> http://karma-runner.github.io/2.0/index.html Karma tool
 
+API Testing: 
+<br> https://www.programmableweb.com/news/how-meltwater-used-rspec-to-test-its-nginx-api-gateway/how-to/2017/12/18
+
+
 <br> https://www.jianshu.com/p/98b854322260  SuperAgent introducing
 
 <br> Install Node-gyp tool: npm install --global --production windows-build-tools
