@@ -7,4 +7,9 @@
 
 <br> https://docs.bitnami.com/kubernetes/how-to/deploy-mean-application-kubernetes-helm/
 
+<br> Install helm on Windows - set the help repo by ailiyun:  http://blog.csdn.net/weiguang1017/article/details/78045013
+
+<br> helm init --upgrade -i registry.cn-hangzhou.aliyuncs.com/google_containers/tiller:v2.5.1 --stable-repo-url https://kubernetes.oss-cn-hangzhou.aliyuncs.com/charts <br>
+
+
 
