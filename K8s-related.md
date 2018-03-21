@@ -13,6 +13,8 @@
 
 <br> Helm chart learning - https://docs.bitnami.com/kubernetes/get-started-kubernetes/
 <br> https://docs.bitnami.com/kubernetes/how-to/create-your-first-helm-chart/
+<br> https://docs.bitnami.com/kubernetes/how-to/deploy-mean-application-kubernetes-helm/
+
 
 
 
