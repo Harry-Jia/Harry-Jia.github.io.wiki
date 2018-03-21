@@ -11,5 +11,9 @@
 
 <br> helm init --upgrade -i registry.cn-hangzhou.aliyuncs.com/google_containers/tiller:v2.5.1 --stable-repo-url https://kubernetes.oss-cn-hangzhou.aliyuncs.com/charts <br>
 
+<br> Helm chart learning - https://docs.bitnami.com/kubernetes/get-started-kubernetes/
+<br> https://docs.bitnami.com/kubernetes/how-to/create-your-first-helm-chart/
+
+
 
 
