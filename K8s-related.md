@@ -15,6 +15,10 @@
 <br> https://docs.bitnami.com/kubernetes/how-to/create-your-first-helm-chart/
 <br> https://docs.bitnami.com/kubernetes/how-to/deploy-mean-application-kubernetes-helm/
 
+<br> Helm usage http://blog.csdn.net/weiguang1017/article/details/78045013
+
+
+
 
 
 
