@@ -18,6 +18,9 @@ https://www.sitepoint.com/user-authentication-mean-stack/
 <br> 
 https://github.com/sitepoint-editors/MEAN-stack-authentication
 
+<br> 
+https://github.com/codefreshdemo/cf-example-nodejs-angular2-mongo/tree/master/public
+
 
 
 
