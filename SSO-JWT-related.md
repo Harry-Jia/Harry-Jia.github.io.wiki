@@ -1,4 +1,5 @@
-https://github.com/tngan/samlify
+https://github.com/tngan/samlify <br>
+https://samlify.js.org/#/?id=samlify
 <br>
 
 JWT sample: <br>
