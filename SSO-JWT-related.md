@@ -12,4 +12,13 @@ https://www.codementor.io/olatundegaruba/5-steps-to-authenticating-node-js-with-
 <br>
 https://github.com/beameio/express-saml2
 
+<br> 
+https://www.sitepoint.com/user-authentication-mean-stack/
+
+<br> 
+https://github.com/sitepoint-editors/MEAN-stack-authentication
+
+
+
+
 
