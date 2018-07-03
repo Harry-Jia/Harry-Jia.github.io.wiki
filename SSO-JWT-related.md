@@ -1,3 +1,6 @@
+OpenID: <br>
+https://stackoverflow.com/questions/42510617/nodejs-express-openid-connect-with-redirect-to-root <br>
+
 https://github.com/tngan/samlify <br>
 https://samlify.js.org/#/?id=samlify
 <br>
