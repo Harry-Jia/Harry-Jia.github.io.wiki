@@ -7,28 +7,16 @@ https://samlify.js.org/#/?id=samlify
 
 JWT sample: <br>
 https://github.com/scotch-io/node-token-authentication <br>
-https://scotch.io/tutorials/authenticate-a-node-js-api-with-json-web-tokens
+https://scotch.io/tutorials/authenticate-a-node-js-api-with-json-web-tokens <br> 
+https://toddmotto.com/angular-2-authentication <br>
+https://www.codementor.io/olatundegaruba/5-steps-to-authenticating-node-js-with-jwt-7ahb5dmyr <br>
+https://github.com/beameio/express-saml2 <br> 
+https://www.sitepoint.com/user-authentication-mean-stack/ <br> 
+https://github.com/sitepoint-editors/MEAN-stack-authentication <br> 
+https://github.com/codefreshdemo/cf-example-nodejs-angular2-mongo/tree/master/public <br>
 
-<br> 
-https://toddmotto.com/angular-2-authentication
-
-<br>
-https://www.codementor.io/olatundegaruba/5-steps-to-authenticating-node-js-with-jwt-7ahb5dmyr
-
-<br>
-https://github.com/beameio/express-saml2
-
-<br> 
-https://www.sitepoint.com/user-authentication-mean-stack/
-
-<br> 
-https://github.com/sitepoint-editors/MEAN-stack-authentication
-
-<br> 
-https://github.com/codefreshdemo/cf-example-nodejs-angular2-mongo/tree/master/public
-<br>
-
-https://www.jianshu.com/p/50ade6f2e4fd <br>
+JWT - https://www.jianshu.com/p/50ade6f2e4fd <br>
+SAML - https://www.jianshu.com/p/636c1ee16eba <br>
 
 
 
