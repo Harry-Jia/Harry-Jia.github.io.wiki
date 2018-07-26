@@ -20,7 +20,7 @@ SAML - https://www.jianshu.com/p/636c1ee16eba <br>
 
 OAuth 2.0 - https://blog.csdn.net/dream8062/article/details/70160305 <br>
 
-
+SAML in IBM - https://www.ibm.com/support/knowledgecenter/zh-tw/SSAW57_9.0.0/com.ibm.websphere.nd.multiplatform.doc/ae/rwbs_libraryapisaml.html <br>
 
 
 
