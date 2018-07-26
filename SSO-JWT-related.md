@@ -26,6 +26,10 @@ https://github.com/sitepoint-editors/MEAN-stack-authentication
 
 <br> 
 https://github.com/codefreshdemo/cf-example-nodejs-angular2-mongo/tree/master/public
+<br>
+
+https://www.jianshu.com/p/50ade6f2e4fd <br>
+
 
 
 
