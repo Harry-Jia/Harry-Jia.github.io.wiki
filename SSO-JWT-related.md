@@ -18,6 +18,9 @@ https://github.com/codefreshdemo/cf-example-nodejs-angular2-mongo/tree/master/pu
 JWT - https://www.jianshu.com/p/50ade6f2e4fd <br>
 SAML - https://www.jianshu.com/p/636c1ee16eba <br>
 
+OAuth 2.0 - https://blog.csdn.net/dream8062/article/details/70160305 <br>
+
+
 
 
 
