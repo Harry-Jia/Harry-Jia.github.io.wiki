@@ -1,3 +1,6 @@
+CORS in Liberty <br> 
+https://stackoverflow.com/questions/24277953/how-to-define-cors-in-websphere-application-server-liberty-profile-v8-5 <br>
+
 OpenID: <br>
 https://stackoverflow.com/questions/42510617/nodejs-express-openid-connect-with-redirect-to-root <br>
 
