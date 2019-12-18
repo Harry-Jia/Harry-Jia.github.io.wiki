@@ -27,7 +27,10 @@ OAuth 2.0 - https://blog.csdn.net/dream8062/article/details/70160305 <br>
 SAML in IBM - https://www.ibm.com/support/knowledgecenter/zh-tw/SSAW57_9.0.0/com.ibm.websphere.nd.multiplatform.doc/ae/rwbs_libraryapisaml.html <br>
 
 **How to disable CORS in Chrome with Visual Studio code : **
-https://stackoverflow.com/questions/58240043/how-to-disable-cors-on-chrome-when-using-visual-studio-code-and-using-amf-on-apa
+
+https://stackoverflow.com/questions/58240043/how-to-disable-cors-on-chrome-when-using-visual-studio-code-and-using-amf-on-apa <br>
+https://alfilatov.com/posts/run-chrome-without-cors/ <br>
+
 
 
 
