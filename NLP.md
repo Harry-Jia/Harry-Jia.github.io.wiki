@@ -8,3 +8,4 @@
 
 5. 依存关系 -句子中词语直接的语法关系 - https://www.jianshu.com/p/5c461cf096c4
 
+https://docs.conda.io/en/latest/miniconda.html - how to install miniconda
