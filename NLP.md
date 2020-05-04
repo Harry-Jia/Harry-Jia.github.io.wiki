@@ -5,3 +5,6 @@
 3. https://spacy.io/usage 
 
 4. https://www.jianshu.com/p/1ede048ef7e6
+
+5. 依存关系 -句子中词语直接的语法关系 - https://www.jianshu.com/p/5c461cf096c4
+
